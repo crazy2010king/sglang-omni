@@ -59,3 +59,29 @@ target/
 # XPU installer lock/backup
 .pyproject.xpu.lock
 .pyproject.cuda.bak
+
+# Local tooling state / local-only artifacts (do not upload)
+.bg-shell/
+.gsd/*.db
+.gsd/*.db-shm
+.gsd/*.db-wal
+.gsd/runtime/
+.gsd/migration/
+# symlink to an out-of-repo docs directory
+docs/code_doc
+# generic large/binary local artifacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.mp4
+*.tar
+*.tar.gz
+*.zip
